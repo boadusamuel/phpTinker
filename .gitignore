@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+*.log
+*.appimage
+*.deb
+*.exe
+*.dmg
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Electron build files
+build/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+*.php
+!composer_example.php
+!composer_working_example.php
+!complex_example.php
+!carbon_example.php
+
+# User data (should not be committed)
+user-data/
+*.user.json
+
+# Debug files
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+

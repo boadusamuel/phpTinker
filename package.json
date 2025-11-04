@@ -1,0 +1,83 @@
+{
+  "name": "phptinker",
+  "version": "1.0.0",
+  "description": "phpTinker - A rapid prototyping tool for PHP",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder"
+  },
+  "keywords": [
+    "php",
+    "prototyping",
+    "playground",
+    "code-editor",
+    "desktop-app",
+    "electron",
+    "monaco-editor",
+    "composer",
+    "developer-tools"
+  ],
+  "author": {
+    "name": "boadusamuel",
+    "email": "boadusamuel@users.noreply.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/boadusamuel/phpTinker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boadusamuel/phpTinker/issues"
+  },
+  "homepage": "https://github.com/boadusamuel/phpTinker#readme",
+  "license": "MIT",
+  "devDependencies": {
+    "@monaco-editor/loader": "^1.6.1",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "dependencies": {
+    "monaco-editor": "^0.45.0"
+  },
+  "build": {
+    "appId": "com.phptinker.app",
+    "productName": "phpTinker",
+    "files": [
+      "src/**/*",
+      "scripts/**/*",
+      "styles/**/*",
+      "index.html",
+      "node_modules/monaco-editor/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "node_modules/monaco-editor/min/vs",
+        "to": "monaco-editor/vs",
+        "filter": ["**/*"]
+      }
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Development",
+      "maintainer": "boadusamuel <boadusamuel@users.noreply.github.com>"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.developer-tools"
+    }
+  }
+}
+
